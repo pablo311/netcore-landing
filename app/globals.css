@@ -584,8 +584,8 @@ body {
 }
 .catalogo {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0 40px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0 32px;
 }
 .catalogo li {
   display: grid;

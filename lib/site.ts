@@ -11,7 +11,7 @@ export const EMPRESA = {
   whatsappLegible: '+595 987 155 379',
   ventas: 'ventas@netcoretec.com.py',
   administracion: 'administracion@netcoretec.com.py',
-  cobertura: 'San Lorenzo, Ciudad del Este y toda la región',
+  cobertura: 'Todo Paraguay',
 }
 
 export const WHATSAPP = `https://wa.me/${EMPRESA.whatsapp}?text=${encodeURIComponent(
@@ -90,13 +90,12 @@ export const VENTA = {
 }
 
 export const CATALOGO = [
-  { icono: 'M3 5h18v11H3zM8 20h8M12 16v4', titulo: 'PCs, notebooks y estaciones de trabajo', marcas: 'Dell, HP, Lenovo, Asus, Apple y Acer' },
-  { icono: 'M4 4h16v7H4zM4 13h16v7H4zM8 7.5h.01M8 16.5h.01M12 7.5h5M12 16.5h5', titulo: 'Servidores y almacenamiento', marcas: 'Dell PowerEdge, HP ProLiant e IBM' },
+  { icono: 'M3 5h18v11H3zM8 20h8M12 16v4', titulo: 'PCs, notebooks y estaciones de trabajo', marcas: 'Dell, HP y Lenovo' },
+  { icono: 'M4 4h16v7H4zM4 13h16v7H4zM8 7.5h.01M8 16.5h.01M12 7.5h5M12 16.5h5', titulo: 'Servidores y almacenamiento', marcas: 'Dell PowerEdge y HP ProLiant' },
   { icono: 'M12 4v5M5 15v-3h14v3M12 9v3M3 15h4v4H3zM10 15h4v4h-4zM17 15h4v4h-4zM10 2h4v3h-4z', titulo: 'Equipos de red y telefonía IP', marcas: 'Mikrotik, Ubiquiti, HP y Grandstream' },
-  { icono: 'M3 7l13-3 2 6-13 3zM9 12.5l1 3.5H4M4 13v6M18 7.5l3 .5', titulo: 'Cámaras, DVR y NVR', marcas: 'Hikvision, Dahua y Ubiquiti' },
-  { icono: 'M13 2L5 13h6l-1 9 9-12h-6z', titulo: 'UPS y respaldo de energía', marcas: 'APC y VCP' },
-  { icono: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4', titulo: 'Firewall y antivirus', marcas: 'Fortinet, Sophos y pfSense' },
-  { icono: 'M3 11l9-7 9 7M5 10v10h14V10M9 15a4 4 0 0 1 6 0M12 18h.01', titulo: 'Automatización de edificios', marcas: 'Fibaro' },
+  { icono: 'M3 7l13-3 2 6-13 3zM9 12.5l1 3.5H4M4 13v6M18 7.5l3 .5', titulo: 'Cámaras, DVR y NVR', marcas: 'Hikvision y Ubiquiti' },
+  { icono: 'M13 2L5 13h6l-1 9 9-12h-6z', titulo: 'UPS y respaldo de energía', marcas: 'APC' },
+  { icono: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4', titulo: 'Firewall y antivirus', marcas: 'Fortinet y Sophos' },
   { icono: 'M8 3v5M16 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4', titulo: 'Cables, conversores y accesorios', marcas: 'Cat6, HDMI, USB y fibra óptica' },
   { icono: 'M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8', titulo: 'Importación a pedido', marcas: 'Cualquier marca, con presupuesto a medida' },
 ]
