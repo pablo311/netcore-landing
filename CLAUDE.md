@@ -1,6 +1,6 @@
 # netcore-landing
 
-Sitio de Netcore en Next.js (App Router) con CSS propio, sin Tailwind. Sale del tablero «Sitio Netcore» de Design. El dominio todavía no apunta a este repo: lo conecta Pablo en Vercel.
+Sitio de Netcore en Next.js (App Router) con CSS propio, sin Tailwind. Sale del tablero «Sitio Netcore» de Design. Está en línea en netcoretec.com.py desde el 22/12/2026 (proyecto `netcore-landing` de Vercel; `www` redirige al dominio sin www). El proyecto viejo, `netcore-dev-soft`, no se borra: sirve para volver atrás.
 
 - `lib/site.ts`: contacto, servicios, marcas, catálogo, clientes y cifras. Un cambio de datos se hace solo ahí.
 - `app/`: `page.tsx` (la portada con sus secciones), `privacidad/`, `terminos/`, `globals.css` (todos los estilos) y `opengraph-image.tsx` (vista previa para WhatsApp y redes).
