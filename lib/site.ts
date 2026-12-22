@@ -101,8 +101,7 @@ export const CATALOGO = [
   { icono: 'M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8', titulo: 'Importación a pedido', marcas: 'Cualquier marca, con presupuesto a medida' },
 ]
 
-// Falta que Pablo confirme estas tres cifras antes de publicar.
-export const CIFRAS = { anos: 10, proyectos: 100, soporte: '24/7' }
+export const CIFRAS = { anos: 10, proyectos: 100 }
 
 // Solo el nombre: nunca datos de sus obras.
 export const CLIENTES = ['Fuelpar', 'El Germano', 'Paseo La Galería', 'Blue Tower', 'Daylic']
@@ -120,7 +119,7 @@ export const PASOS = [
   { titulo: 'Diagnóstico', texto: 'Relevamos la infraestructura actual e identificamos las necesidades de su empresa.' },
   { titulo: 'Propuesta', texto: 'Presentamos el diseño propuesto y un presupuesto detallado, sin compromiso.' },
   { titulo: 'Implementación', texto: 'Instalamos, verificamos el funcionamiento y entregamos la documentación técnica.' },
-  { titulo: 'Soporte', texto: 'Acompañamiento posterior y monitoreo continuo.' },
+  { titulo: 'Soporte', texto: 'Acompañamiento posterior y mantenimiento preventivo.' },
 ]
 
 // Obra inventada para mostrar cómo es un reporte: siempre dice «Ejemplo».

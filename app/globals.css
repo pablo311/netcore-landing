@@ -639,8 +639,8 @@ body {
 }
 .cifras {
   display: flex;
-  justify-content: space-between;
-  gap: 24px;
+  justify-content: flex-end;
+  gap: 64px;
 }
 .cifras div {
   display: flex;
@@ -1123,10 +1123,6 @@ body {
   }
   .razones {
     gap: 28px;
-  }
-  .cifras {
-    justify-content: space-between;
-    gap: 16px;
   }
   .cifras dd {
     font-size: 40px;

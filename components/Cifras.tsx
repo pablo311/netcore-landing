@@ -39,10 +39,6 @@ export default function Cifras() {
         <dt>proyectos</dt>
         <dd>{Math.round(CIFRAS.proyectos * avance)}+</dd>
       </div>
-      <div>
-        <dt>soporte</dt>
-        <dd>{CIFRAS.soporte}</dd>
-      </div>
     </dl>
   )
 }
