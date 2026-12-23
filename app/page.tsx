@@ -133,7 +133,7 @@ export default function Inicio() {
                   <div className="reporte-avance">
                     <b>{avance} %</b>
                     <span>
-                      {REPORTE.certificados} de {REPORTE.puntos} puntos de red certificados. Cada triángulo es un punto.
+                      {REPORTE.certificados} de {REPORTE.puntos} puntos de red certificados.
                     </span>
                   </div>
                 </div>
